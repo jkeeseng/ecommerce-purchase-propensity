@@ -8,7 +8,7 @@ import duckdb
 
 ROOT = Path(__file__).resolve().parent
 DATA = ROOT.parent
-SOURCE = DATA / "userdata/4f-lv-final-export.csv"
+SOURCE = DATA / "data/raw/4f-lv-final-export.csv"
 OUTPUT = DATA / "data/processed/events.parquet"
 
 

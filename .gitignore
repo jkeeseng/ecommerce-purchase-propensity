@@ -24,3 +24,9 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+# Editor settings and local model artifacts
+.vscode/
+mlruns/
+*.pkl
+*.joblib
