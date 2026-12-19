@@ -1,0 +1,26 @@
+# Local datasets, generated tables and notebook shortcuts
+/data
+/userdata
+/notebooks/data
+/notebooks/userdata
+*.csv
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local settings and secrets
+.DS_Store
+.env
+.env.*
+!.env.example
